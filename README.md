@@ -64,7 +64,6 @@ The server runs on `http://localhost:8080`.
 ## Thanks to
 
 [![GitHub](https://img.shields.io/badge/rzkyydev-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rzkyydev)
-[![GitHub](https://img.shields.io/badge/Rizky878-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rzkyydev)
 
 <div align="center">
 
